@@ -7,24 +7,74 @@ has_children: true
 
 # Ideate. Create. Share. Learn more about Community Sprints
 
-## Upcoming Community Sprints & Events - Join in the fun today:
+## 2027 Upcoming Events
 
-### Confirmed Events - Save The Date or Register Today
-- October 19-20 - Amsterdam Community Sprint (in-person!) Amsterdam, Netherlands - [Register now!](https://invite.salesforce.com/amsterdamcommunitysprint)
-- October 22 - UK Housing Workshop. London, UK - [Register now!](https://invite.salesforce.com/affordablehousingworkshop)
-- November 9-10 - San Francisco Community Sprint (in-person!) - [Register now!](https://invite.salesforce.com/sanfranciscocommunitysprint)
+We're so excited to share where we'll be gathering with the Nonprofit Community in 2027. All events are planned and subject to change until registration goes live, so we recommend refundable travel options. We'll update this page as details are confirmed.
 
-### Unconfirmed But Planned Events
+**What's a Community Sprint?** Think of it like a hackathon, but instead of competing, everyone works together on shared projects to build open-source Salesforce solutions for nonprofits. Sprints are free, and anyone with Salesforce experience is welcome: admins, developers, architects, marketers, and more. No coding experience required.
 
-*Unconfirmed event dates, venues, and locations are subject to change or cancellation. Additional events may be added. Please take this into consideration before booking any travel arrangements.*
-- January 2027 - Virtual Community Sprint (Online)
+### Virtual
 
-### Important Schedule Updates:
+**Community Sprints**
 
-We've made a couple of changes to ensure the best possible experience for you and avoid conflicts with other major community events:
+| Dates | Event | Registration |
+|---|---|---|
+| 20-21 January 2027 | Virtual Community Sprint | [Register now!](https://invite.salesforce.com/virtualcommunitysprintjan2027) |
+| 17-18 August 2027 | Virtual Community Sprint | Coming soon |
+| January 2028 (TBD) | Virtual Community Sprint | Coming soon |
 
-- Chicago Spring Sprint - We've decided not to move forward with this event. After reviewing the calendar, every potential date conflicted with World Tours, Dreamin' events, Connections, or federal holidays. We know your time is valuable, and we want to maximize attendance when we bring Sprints to Chicago—we're already looking at options for 2027!
-- Fall Sprint Location Change - We're moving our fall Sprint from Denver to San Francisco. While we loved our time in Denver last year and hope to return in the future, San Francisco allows us to host you in a Salesforce Tower with larger capacity and an even better venue—while still delivering a west-USA regional event for the community.
+### Asia Pacific
+
+**Community Sprints**
+
+| Dates | Event | Registration |
+|---|---|---|
+| 1-2 March 2027 | Community Sprint, Sydney, AU | [Register now!](https://invite.salesforce.com/sydneycommunitysprintmarch2027) |
+
+**Nonprofit Community Engagement**
+
+| Dates | Event | Registration |
+|---|---|---|
+| 3 March 2027 | World Tour Sydney, AU | [Register now!](https://www.salesforce.com/au/events/world-tour/sydney27/) |
+
+### North America
+
+**Community Sprints**
+
+| Dates | Event | Registration |
+|---|---|---|
+| 15-16 April 2027 | Community Sprint, Atlanta, GA (our first Georgia Sprint!) | Coming soon |
+| 22-23 June 2027 | Community Sprint, Chicago, IL | Coming soon |
+| November 2027 (TBD) | Community Sprint, San Francisco, CA | Coming soon |
+
+**Nonprofit Community Engagement**
+
+| Dates | Event | Registration |
+|---|---|---|
+| 10-11 March 2027 | TDX, San Francisco | [Register now!](https://www.salesforce.com/tdx/register/) |
+| 17 March 2027 | World Tour Washington, DC | Coming soon |
+| 6-7 April 2027 | True North Dreamin', Toronto | [Register now!](https://www.truenorthdreamin.com/tickets-tnd27) |
+| 22 April 2027 | World Tour New York City | Coming soon |
+| May 2027 (TBD) | Nonprofit Dreamin', St. Louis | Coming soon |
+| 4-6 August 2027 | Midwest Dreamin', St. Louis | Coming soon |
+| 21-23 September 2027 | Dreamforce, San Francisco | Coming soon |
+| 2 December 2027 | World Tour New York City | Coming soon |
+
+### Europe and the UK
+
+**Community Sprints**
+
+| Dates | Event | Registration |
+|---|---|---|
+| 8-9 June 2027 | Community Sprint, London | Coming soon |
+| October 2027 (TBD) | UK Housing Community Sprint, location TBD (not London) | Coming soon |
+
+**Nonprofit Community Engagement**
+
+| Dates | Event | Registration |
+|---|---|---|
+| 10 June 2027 | World Tour London | Coming soon |
+| 14 October 2027 | World Tour London | Coming soon |
 
 Thank you for your continued excitement and participation in Sprint events. We can't wait to see you at an upcoming event! 
 
